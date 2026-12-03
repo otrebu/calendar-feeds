@@ -2069,3 +2069,7 @@
 {"level":30,"time":1796156437724,"pid":2356,"hostname":"runnervm3lb7s","url":"https://api.stormglass.io/v2/tide/extremes/point?lat=49.18&lng=-2.11&start=2026-12-29T00:00:00.000Z&end=2026-12-31T00:00:00.000Z","msg":"fetching tides"}
 {"level":30,"time":1796156438451,"pid":2356,"hostname":"runnervm3lb7s","events":8,"msg":"tide events parsed"}
 {"level":30,"time":1796156438816,"pid":2356,"hostname":"runnervm3lb7s","added":4,"file":"tides.ics","msg":"calendar updated"}
+{"level":30,"time":1796261493482,"pid":2547,"hostname":"runnervm5g69j","provider":"tides","days":30,"outFile":"tides.ics","msg":"start generation"}
+{"level":30,"time":1796261494656,"pid":2547,"hostname":"runnervm5g69j","url":"https://api.stormglass.io/v2/tide/extremes/point?lat=49.18&lng=-2.11&start=2026-12-30T00:00:00.000Z&end=2027-01-02T00:00:00.000Z","msg":"fetching tides"}
+{"level":30,"time":1796261495343,"pid":2547,"hostname":"runnervm5g69j","events":11,"msg":"tide events parsed"}
+{"level":30,"time":1796261495824,"pid":2547,"hostname":"runnervm5g69j","added":7,"file":"tides.ics","msg":"calendar updated"}
